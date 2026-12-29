@@ -373,6 +373,7 @@ jobs:
               --android_abi arm64-v8a
               --cmake_extra_defines
               onnxruntime_BUILD_UNIT_TESTS=OFF
+              onnxruntime_USE_KLEIDIAI=OFF
             release_config: Release
           - artifact_name: ${{ inputs.target || 'onnxruntime' }}-ios-arm64
             os: macos-15
